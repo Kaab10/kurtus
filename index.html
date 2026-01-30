@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cafe Kurtus</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <video class="site-bg-video" autoplay muted loop playsinline>
+      <source src="images/third.mp4" type="video/mp4" />
+    </video>
+    <div class="site-bg-overlay"></div>
+
+    <header class="hero" id="home">
+
+      <nav class="navbar">
+        <div class="logo">Cafe Kurtus</div>
+        <div class="nav-links">
+          <a href="#about">About</a>
+          <a href="#menu">Menu</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#experience">Experience</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <div class="cart">
+          <span class="cart-label">Cart</span>
+          <span class="cart-count" id="cartCount">0</span>
+        </div>
+      </nav>
+
+      <div class="hero-content">
+        <div class="hero-text">
+          <p class="eyebrow">Artisan Roasts · Cozy Nights</p>
+          <h1>Step into a cinematic 3D cafe experience.</h1>
+          <p class="hero-subtext">
+            Sip handcrafted espresso, savor artisan pastries, and escape the
+            city rush inside our immersive cafe world.
+          </p>
+          <div class="hero-actions">
+            <button class="primary-btn" id="bookTableBtn">Book Table</button>
+            <button class="ghost-btn" id="viewMenuBtn">View Menu</button>
+          </div>
+          <div class="hero-details">
+            <div>
+              <h3>4.9★</h3>
+              <p>Guest rating</p>
+            </div>
+            <div>
+              <h3>15 min</h3>
+              <p>Average wait</p>
+            </div>
+            <div>
+              <h3>7 AM - 11 PM</h3>
+              <p>Daily hours</p>
+            </div>
+          </div>
+        </div>
+        <div class="hero-canvas-wrapper">
+          <video class="hero-panel-video" autoplay muted loop playsinline>
+            <source src="images/second.mp4" type="video/mp4" />
+          </video>
+          <canvas id="threecanvas" aria-label="3D cafe scene"></canvas>
+          <div class="canvas-overlay">
+            <p>Rotate. Relax. Sip.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-marquee">
+        <div class="marquee-track">
+          <span>Espresso Lab</span>
+          <span>Midnight Brews</span>
+          <span>Signature Latte Art</span>
+          <span>Slow Drip Ritual</span>
+          <span>Ambient Sessions</span>
+          <span>Espresso Lab</span>
+          <span>Midnight Brews</span>
+          <span>Signature Latte Art</span>
+          <span>Slow Drip Ritual</span>
+          <span>Ambient Sessions</span>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="section about" id="about">
+        <div class="section-header">
+          <h2>About Us</h2>
+          <p>
+            At Cafe Kurtus, we blend modern coffee artistry with cozy ambiance
+            and immersive design. Every cup is hand-poured, every detail is
+            intentional.
+          </p>
+        </div>
+        <div class="about-cards">
+          <div class="card">
+            <img
+              src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?auto=format&fit=crop&w=800&q=80"
+              alt="Roasted coffee beans"
+              loading="lazy"
+            />
+            <h3>Signature Roasts</h3>
+            <p>
+              Small-batch beans from ethical farms, roasted to bring out rich
+              caramel and cacao notes.
+            </p>
+          </div>
+          <div class="card">
+            <img
+              src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&fit=crop&w=800&q=80"
+              alt="Cozy cafe interior"
+              loading="lazy"
+            />
+            <h3>Cozy Interiors</h3>
+            <p>
+              Velvet lighting, soft acoustics, and a warm color palette create
+              the perfect escape.
+            </p>
+          </div>
+          <div class="card">
+            <img
+              src="https://images.unsplash.com/photo-1459755486867-b55449bb39ff?auto=format&fit=crop&w=800&q=80"
+              alt="Latte art in a cup"
+              loading="lazy"
+            />
+            <h3>Crafted Moments</h3>
+            <p>
+              Latte art workshops, live acoustic sets, and late-night espresso
+              tastings.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section menu" id="menu">
+        <div class="section-header">
+          <h2>Featured Menu</h2>
+          <p>Seasonal favorites curated by our baristas.</p>
+        </div>
+        <div class="menu-grid">
+          <article class="menu-card">
+            <img
+              src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=800&q=80"
+              alt="Velvet latte"
+              loading="lazy"
+            />
+            <div class="menu-info">
+              <h3>Velvet Latte</h3>
+              <p>Silky oat milk, espresso, vanilla bean.</p>
+              <span>$5.80</span>
+            </div>
+            <button class="menu-btn" data-item="Velvet Latte">Add to Cart</button>
+          </article>
+          <article class="menu-card">
+            <img
+              src="https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=800&q=80"
+              alt="Mocha noir"
+              loading="lazy"
+            />
+            <div class="menu-info">
+              <h3>Mocha Noir</h3>
+              <p>Dark chocolate, espresso, cocoa dust.</p>
+              <span>$6.20</span>
+            </div>
+            <button class="menu-btn" data-item="Mocha Noir">Add to Cart</button>
+          </article>
+          <article class="menu-card">
+            <img
+              src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=800&q=80"
+              alt="Honey cappuccino"
+              loading="lazy"
+            />
+            <div class="menu-info">
+              <h3>Honey Cappuccino</h3>
+              <p>Golden honey, cinnamon, microfoam.</p>
+              <span>$5.40</span>
+            </div>
+            <button class="menu-btn" data-item="Honey Cappuccino">
+              Add to Cart
+            </button>
+          </article>
+          <article class="menu-card">
+            <img
+              src="https://images.unsplash.com/photo-1507133750040-4a8f57021571?auto=format&fit=crop&w=800&q=80"
+              alt="Midnight cold brew"
+              loading="lazy"
+            />
+            <div class="menu-info">
+              <h3>Midnight Cold Brew</h3>
+              <p>20-hour steeped, citrus zest, cream.</p>
+              <span>$4.90</span>
+            </div>
+            <button class="menu-btn" data-item="Midnight Cold Brew">
+              Add to Cart
+            </button>
+          </article>
+          <article class="menu-card">
+            <img
+              src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=800&q=80"
+              alt="Almond croissant"
+              loading="lazy"
+            />
+            <div class="menu-info">
+              <h3>Almond Croissant</h3>
+              <p>Toasted almonds, butter glaze.</p>
+              <span>$3.80</span>
+            </div>
+            <button class="menu-btn" data-item="Almond Croissant">
+              Add to Cart
+            </button>
+          </article>
+          <article class="menu-card">
+            <img
+              src="https://images.unsplash.com/photo-1541167760496-1628856ab772?auto=format&fit=crop&w=800&q=80"
+              alt="Rose chai"
+              loading="lazy"
+            />
+            <div class="menu-info">
+              <h3>Rose Chai</h3>
+              <p>Masala chai, rose syrup, cardamom.</p>
+              <span>$4.60</span>
+            </div>
+            <button class="menu-btn" data-item="Rose Chai">Add to Cart</button>
+          </article>
+        </div>
+      </section>
+
+      <section class="section gallery" id="gallery">
+        <div class="section-header">
+          <h2>Cafe Moments</h2>
+          <p>Snapshots from our late-night brews and slow mornings.</p>
+        </div>
+        <div class="gallery-grid">
+          <figure class="image-tile">
+            <img
+              src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=900&q=80"
+              alt="Cafe counter with pastries"
+              loading="lazy"
+            />
+          </figure>
+          <figure class="image-tile">
+            <img
+              src="https://images.unsplash.com/photo-1504753793650-d4a2b783c15e?auto=format&fit=crop&w=900&q=80"
+              alt="Pouring latte art"
+              loading="lazy"
+            />
+          </figure>
+          <figure class="image-tile">
+            <img
+              src="https://images.unsplash.com/photo-1470337458703-46ad1756a187?auto=format&fit=crop&w=900&q=80"
+              alt="Cafe interior seating"
+              loading="lazy"
+            />
+          </figure>
+          <figure class="image-tile">
+            <img
+              src="https://images.unsplash.com/photo-1498654896293-37aacf113fd9?auto=format&fit=crop&w=900&q=80"
+              alt="Espresso and pastry"
+              loading="lazy"
+            />
+          </figure>
+          <figure class="image-tile">
+            <img
+              src="https://images.unsplash.com/photo-1481391032119-d89fee407e44?auto=format&fit=crop&w=900&q=80"
+              alt="Coffee beans on table"
+              loading="lazy"
+            />
+          </figure>
+          <figure class="image-tile">
+            <img
+              src="https://images.unsplash.com/photo-1453614512568-c4024d13c247?auto=format&fit=crop&w=900&q=80"
+              alt="Barista brewing coffee"
+              loading="lazy"
+            />
+          </figure>
+        </div>
+      </section>
+
+      <section class="section video-section" id="experience">
+        <div class="section-header">
+          <h2>Immersive Experience</h2>
+          <p>See the cafe glow with our ambient motion reel.</p>
+        </div>
+        <div class="video-card">
+          <video class="ambient-video" autoplay muted loop playsinline>
+            <source
+              src="https://cdn.coverr.co/videos/coverr-barista-making-coffee-8792/1080p.mp4"
+              type="video/mp4"
+            />
+          </video>
+          <div class="video-overlay">
+            <h3>Slow pours. Soft lights.</h3>
+            <p>Experience our signature ritual in motion.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section contact" id="contact">
+        <div class="section-header">
+          <h2>Contact & Reservations</h2>
+          <p>Reserve a table or ask about private events.</p>
+        </div>
+        <form class="contact-form">
+          <input type="text" name="name" placeholder="Full name" required />
+          <input type="email" name="email" placeholder="Email address" required />
+          <input type="datetime-local" name="date" required />
+          <textarea
+            name="message"
+            rows="4"
+            placeholder="Tell us about your visit"
+            required
+          ></textarea>
+          <button type="submit" class="primary-btn">Send Request</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>© 2026 Cafe Kurtus. Crafted with espresso and imagination.</p>
+    </footer>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="https://unpkg.com/three@0.160.0/build/three.min.js"></script>
+    <script src="https://unpkg.com/three@0.160.0/examples/js/loaders/GLTFLoader.js"></script>
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
+
+<script></script> src="http: //unpkg.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=800&q=80"
+<script></script>script class </script> src="https://image-title" 
+<script></script> src<article</script src="images/third.mp4" 
+<script></script> src=</script</ class src= src 
